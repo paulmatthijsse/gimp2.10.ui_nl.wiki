@@ -1,0 +1,3 @@
+Welcome to the gimp2.10.ui_nl wiki!
+
+Welkom dus Just, even zien of dit een praktische manier is om samen te werken... 
